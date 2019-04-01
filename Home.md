@@ -1,1 +1,1 @@
-Welcome to the DB wiki!
+[Mysql](https://github.com/linhtV/DB/wiki/Mysql)
